@@ -1,0 +1,131 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Aufaqkh</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans text-gray-800 scroll-smooth">
+  <header class="fixed top-0 left-0 w-full bg-white shadow-md z-50">
+    <div class="container mx-auto flex items-center justify-between px-4 py-3">
+      <div class="flex items-center space-x-3">
+        <img src="foto/WhatsApp Image 2025-09-12 at 20.18.41_e3250d2f.jpg" alt="Profile"
+          class="w-10 h-10 sm:w-12 sm:h-12 rounded-full object-cover shadow-md">
+        <span class="text-lg font-bold text-blue-600">Aufaqkh</span>
+      </div> 
+
+      <nav class="hidden md:block">
+        <ul class="flex space-x-6">
+          <li><a class="px-2 py-1 hover:text-blue-500" href="#home">Home</a></li>
+          <li><a class="px-2 py-1 hover:text-blue-500" href="#profile">Our Profile</a></li>
+          <li><a class="px-2 py-1 hover:text-blue-500" href="#portfolio">Portfolio</a></li>
+          <li><a class="px-2 py-1 hover:text-blue-500" href="#message-us">Message Us</a></li>
+        </ul>
+      </nav>
+      <button id="menu-btn" class="md:hidden text-2xl text-gray-700 focus:outline-none">☰</button>
+    </div>
+    <nav id="menu" class="hidden md:hidden bg-gray-100">
+      <ul class="flex flex-col items-center space-y-3 py-4">
+        <li><a class="hover:text-blue-500" href="#home">Home</a></li>
+        <li><a class="hover:text-blue-500" href="#profile">Our Profile</a></li>
+        <li><a class="hover:text-blue-500" href="#portfolio">Portfolio</a></li>
+        <li><a class="hover:text-blue-500" href="#message-us">Message Us</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="pt-24">
+    <section id="home"
+      class="min-h-screen flex flex-col items-center justify-center bg-gradient-to-r from-blue-500 to-purple-500 text-white text-center px-4">
+      <h1 class="text-3xl sm:text-5xl font-extrabold mb-4">Welcome <span class="text-yellow-300">User</span>!</h1>
+      <p class="text-base sm:text-lg">This is my personal portfolio website</p>
+    </section>
+    <section id="profile" class="min-h-screen flex flex-col items-center justify-center bg-gray-100 px-4 text-center">
+      <h2 class="text-2xl sm:text-4xl font-semibold mb-6">Our Profile</h2>
+      <img src="foto/WhatsApp Image 2025-09-12 at 20.18.41_e3250d2f.jpg" alt="Profile Photo"
+        class="w-28 h-28 sm:w-40 sm:h-40 rounded-full object-cover shadow-lg mb-4">
+      <p class="max-w-2xl text-gray-600 text-sm sm:text-base leading-relaxed">
+       Hi, I'm Aufaqkh. A vocational high school student majoring in [Your Major] and currently exploring the world of coding.
+I enjoy [your interests—e.g., designing websites, experimenting with new technologies, and solving problems with code].
+Even though I'm still learning, I’m passionate about growing my skills and creating something meaningful.
+      </p>
+    </section>
+    <section id="portfolio" class="min-h-screen flex flex-col items-center justify-center px-4">
+      <h2 class="text-2xl sm:text-4xl font-semibold mb-8">Portfolio</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 w-full max-w-6xl">
+        
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden">
+          <img src="foto/Screenshot 2025-09-13 104823.png" alt="Project 1" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="font-bold">Website Profil Saya</h3>
+            <p class="text-sm text-gray-500 leading-relaxed">Hello! I'm Aufaa, an active vocational high school student who enjoys 
+              sports like futsal and Fishing. I also enjoy learning new things, socializing, and staying calm 
+              in any situation.</p>
+          </div>
+        </div>
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden">
+          <img src="foto/Screenshot 2025-09-13 104902.png" alt="Project 2" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="font-bold">website skill</h3>
+            <p class="text-sm text-gray-500 leading-relaxed">Coding is about creating programs and solving problems with code.Web Design makes websites look
+               good and easy to use.Networking connects devices and keeps internet running.
+              Editing improves photos and videos to be more engaging.</p>
+          </div>
+        </div>
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden">
+          <img src="foto/WhatsApp Image 2025-09-13 at 10.42.48_0187ca20.jpg" alt="Project 3" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="font-bold">Pomodoro Website</h3>
+            <p class="text-sm text-gray-500 leading-relaxed">Pomodoro Timer is a simple app that helps you manage your study or work 
+              time using the Pomodoro technique. It features Work (25 min) and Break modes, with Start and Reset buttons.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="message-us" class="py-16 px-6 bg-white">
+      <div class="max-w-5xl mx-auto">
+        <h2 class="text-3xl font-semibold text-center mb-10 text-indigo-700">Message Us</h2>
+        <div class="grid md:grid-cols-2 gap-10">
+
+          <form id="contact-form" class="bg-indigo-50 p-6 rounded-lg shadow">
+            <div class="mb-4">
+              <label for="name" class="block mb-2 font-semibold">Nama:</label>
+              <input type="text" id="name" class="border p-2 w-full rounded">
+            </div>
+            <div class="mb-4">
+              <label for="dob" class="block mb-2 font-semibold">Tanggal Lahir:</label>
+              <input type="date" id="dob" class="border p-2 w-full rounded">
+            </div>
+            <div class="mb-4">
+              <label class="block mb-2 font-semibold">Jenis Kelamin:</label>
+              <input type="radio" name="gender" value="Laki-laki"> Laki-laki
+              <input type="radio" name="gender" value="Perempuan" class="ml-4"> Perempuan
+            </div>
+            <div class="mb-4">
+              <label for="message" class="block mb-2 font-semibold">Pesan:</label>
+              <textarea id="message" class="border p-2 w-full rounded" rows="4"></textarea>
+            </div>
+            <button type="button" onclick="validateForm();" class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded">
+              Submit
+            </button>
+          </form>
+
+          <div id="output" class="bg-indigo-50 p-6 rounded-lg shadow">
+            <p><strong>Current time:</strong> <span id="current-time">-</span></p>
+            <p><strong>Nama:</strong> <span id="out-name">-</span></p>
+            <p><strong>Tanggal Lahir:</strong> <span id="out-dob">-</span></p>
+            <p><strong>Jenis Kelamin:</strong> <span id="out-gender">-</span></p>
+            <p><strong>Pesan:</strong> <span id="out-message">-</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="bg-gray-800 text-white text-center p-4 text-sm">
+    &copy; 2025 Fridzkiii. All rights reserved.
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

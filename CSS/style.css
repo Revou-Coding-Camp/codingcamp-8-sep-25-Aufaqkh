@@ -1,0 +1,11 @@
+body {
+  scroll-behavior: smooth;
+}
+
+#menu {
+  transition: all 0.3s ease-in-out;
+}
+
+#form-status {
+  text-align: center;
+}
